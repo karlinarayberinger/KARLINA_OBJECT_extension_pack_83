@@ -1,0 +1,13 @@
+/**
+ * file: journal_karbytes_30november2026_p1.txt
+ * type: plain-text
+ * date: 29_NOVEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+Errata pertaining to the approximately 25 gigabyte partition of karbytes named karbytes2026_9...
+
+The latest canon KARBYTES update was logged in the wrong file. Namely, it was listed in the file named karbytes_for_life_blog_updates.txt instead of the file named karbytes_ultimate_archive_updates.txt.
+
+Those particular files are part of the KARLINA_OBJECT_extension_pack_82 micro-directory (which is the newest KARLINA_OBJECT_extension_pack micro-directory in karbytes2026_9).

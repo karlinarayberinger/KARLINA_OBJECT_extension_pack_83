@@ -1,0 +1,81 @@
+/**
+ * file: chatgpt_karbytes_30november2026_p0.txt
+ * type: plain-text
+ * date: 29_NOVEMBER_2026
+ * author: karbytes
+ * license: PUBLIC_DOMAIN
+ */
+
+The following is a plain-text transcript of a conversation between karbytes and ChatGPT 6.2 Sol (Max Effort) (Work Mode) which took place between 11:59PM Pacific Standard Time on 28_NOVEMBER_2026 and 11:59PM Pacific Standard Time on 30_NOVEMBER_2026.
+
+* * *
+
+karbytes:
+
+Just checking in...
+
+From my vantage at the time this message is being sent to you it is within five minutes of 4:10PM Pacific Standard Time on 29_NOVEMBER_2026 and I am localized to the metropolis named Castro Valley, California.
+
+ChatGPT:
+
+Check-in received, karbytes. Castro Valley, California, around 4:10 p.m. PST on 29 November 2026.
+
+karbytes:
+
+What I would like you to do is transcribe the following (temporarily available) video and extract all of its available EXIF data...
+
+https://raw.githubusercontent.com/informationcrystals/projects/main/karbytes_thinking_29november2026_p0.mp4
+
+ChatGPT:
+
+[Worked for 9m 42s]
+
+I transcribed the full five-minute clip and extracted its embedded metadata. The text file contains the transcript and the complete field listings. karbytes_thinking_29november2026_p0_transcript_and_metadata.txt[karbytes_thinking_29november2026_p0_transcript_and_metadata.txt](sandbox:/workspace/scratch/938c8bcf61e8/karbytes_video_29nov2026/karbytes_thinking_29november2026_p0_transcript_and_metadata.txt)
+
+## Transcript
+
+I cross-checked two speech-recognition passes and standardized project and product names. Timestamps are approximate. The bracketed word at 02:23 is uncertain.
+
+**00:02** Okay, today is the 29th of November, 2026, and I'm recording this video with the intent of only saving the transcribed spoken component and then discarding everything else because that audiovisual data is very expensive in terms of data real estate in KARBYTES.
+
+**00:30** So the challenge with the fourth M-DISC partition of KARBYTES is to be as compact as I can, or as compact as I can stand, which means that I'm likely going to be making video recordings of myself and merely keeping the transcribed spoken text in order to maximize how much information I can extract from my time.
+
+**01:07** That also helps to filter out data that might be extraneous to what I'm saying, such as environmental noise.
+
+**01:22** I like to make KARBYTES increasingly focused on what I consider to be on-brand for KARBYTES in terms of what my content goals are. Rather than explain what my content goals are, I'd rather just demonstrate what my goals are just by showing what kinds of content I intend to make more of the focus.
+
+**01:48** So what I'm going to do today is have ChatGPT help me quickly generate the micro-directory web page for Karlina Object Extension Pack 83, which is part of the fourth disc instead of the third disc, and it's part of KARBYTES_2026_10. Or maybe I'll even start with the new year and make it KARBYTES_2027_0.
+
+**02:23** I think the latter makes more sense because that's the kind of convention I already used. Last year, I started using 2026 in the partition names, even though it was still late [to] the year 2025, because I wanted to seal up the first M-DISC of KARBYTES, which is called KARBYTES_2025_22.
+
+**02:50** So what I'll do is have ChatGPT enumerate the file names and the raw GitHub URLs for those files in the order they're listed in GitHub repository after I put the files in the repository.
+
+**03:10** And then after the repository is relatively complete, I'll set it to private, but download the components and put it onto a disc or put it onto the public Information Crystals public repository.
+
+**03:28** That way it's available to the public, but it's not yet officially part of the canon KARBYTES, so that the hiatus can actually function as a clean temporal break between the third disc completion and the beginning of the fourth disc being canon KARBYTES material.
+
+**03:50** So it's still going to be temporarily publicly available, but that's because it's not officially what I consider to be yet part of the canon KARBYTES. It's just for the sake of generating the hyperlinks for the surface web page micro-directory for Karlina Object Extension Pack 83.
+
+**04:16** So I'll have some artificial intelligence transcribe this video and then throw away the video file and just keep the text.
+
+**04:27** I might have either ChatGPT transcribe this video or I'll have TurboScribe do it, but the benefit with ChatGPT doing it is that ChatGPT learned what my naming conventions are for a lot of things, so I don't have to do as much correction because it kind of auto-formats special keywords and such. So less work for me overall if I use ChatGPT.
+
+## Embedded metadata
+
+ExifTool found **no standard EXIF, GPS, XMP, or maker-note fields**. The file carries MP4/QuickTime metadata and codec information.
+
+[preformatted_text]
+
+| Field | Value |
+|---|---|
+| Embedded creation and modification timestamps | 29 November 2026, 23:55:46 UTC, equivalent to **3:55:46 p.m. PST** |
+| Samsung UTC offset tag | `-0800` |
+| Android version and capture rate | Android `17`, `30.000000` fps |
+| Duration and file size | 5:00.967, 16,690,188 bytes |
+| MP4 file header | `isom`, compatible with `isom`, `iso2`, `avc1`, and `mp41` |
+| Stored MP4 brand tags | `mp42`, minor version `0`, compatible brands `isommp42` |
+| Video | H.264 High, Level 1.2, 148 × 266 pixels, 30 fps, 9,029 frames |
+| Audio | AAC-LC stereo, 48,000 Hz |
+| Encoder tags | `Lavf60.3.100` for the container, `Lavc60.3.100 libx264` for the video |
+
+[end preformatted_text]
