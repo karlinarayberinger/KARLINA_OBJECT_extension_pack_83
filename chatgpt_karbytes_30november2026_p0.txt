@@ -1,7 +1,7 @@
 /**
  * file: chatgpt_karbytes_30november2026_p0.txt
  * type: plain-text
- * date: 29_NOVEMBER_2026
+ * date: 30_NOVEMBER_2026
  * author: karbytes
  * license: PUBLIC_DOMAIN
  */
@@ -79,3 +79,138 @@ ExifTool found **no standard EXIF, GPS, XMP, or maker-note fields**. The file ca
 | Encoder tags | `Lavf60.3.100` for the container, `Lavc60.3.100 libx264` for the video |
 
 [end preformatted_text]
+
+karbytes:
+
+Just checking in...
+
+From my vantage at the time this message is being sent to you it is within five minutes of 9:53PM Pacific Standard Time on 29_NOVEMBER_2026 and I am localized to the metropolis named Castro Valley, California.
+
+ChatGPT:
+
+Check-in received, karbytes. Castro Valley, California, around 9:53 p.m. PST on 29 November 2026.
+
+karbytes:
+
+Right now the @karlinarayberinger GitHub repository named KARLINA_OBJECT_extension_pack_83 is public (just for approximately ten minutes before I set it back to private until after the Third Official Major KARYTES Hiatus (Spanning the Winter Months of the Year 2026 and Perhaps Beyond) is deemed by karbytes to be done (as soon as the next canon KARBYTES update is created and logged). Before I have you list the URLs of each file which is currently in that repository (in the order they are listed), I would like you to first review the following errata journal entry and provide your thoughts on it...
+
+https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/journal_karbytes_30november2026_p1.txt
+
+ChatGPT:
+
+[Worked for 53s]
+
+I checked both logs and confirmed the errata. The four entries stamped **11:33 p.m. PST on 28 November 2026** appear at the end of `karbytes_for_life_blog_updates.txt`. They record updates to the Pack 82 directory, both macro-directory pages, and the KARBYTES Ultimate Archive home page. The intended log, `karbytes_ultimate_archive_updates.txt`, ends at **8:49 a.m. PST on 26 October 2026**. The blog log itself says it was closed to further updates on 15 October. [Blog update log](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/blob/main/karbytes_for_life_blog_updates.txt) · [Ultimate Archive update log](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/blob/main/karbytes_ultimate_archive_updates.txt)
+
+I think Pack 83 is a good place to record this correction. A reader consulting the Ultimate Archive log alone could date the last pre-hiatus update a month too early. The errata points them to the surviving record and preserves the history of how it was filed in the finalized Pack 82.
+
+The one detail I’d add is the original timestamp. “The latest canon KARBYTES update” is clear at the time of writing, and **28 November 2026 at 11:33 p.m. PST** will still identify the exact four entries after later updates are logged. [Errata journal entry](https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/journal_karbytes_30november2026_p1.txt)
+
+karbytes:
+
+Alright, as I prepare to eventually create the KARLINA_OBJECT_extension_pack_83 micro-directory component of KARBYTES_ULTIMATE_ARCHIVE by the end of the Winter 2026 Hiatus, I would like you to list the raw Uniform Resource Locators for each file in the @karlinarayberinger GitHub repository named KARLINA_OBJECT_extension_pack_83.
+
+ChatGPT:
+
+[Worked for 1m 5s]
+
+All 28 raw file URLs from the main branch of KARLINA_OBJECT_extension_pack_83, in the order shown on GitHub:
+1. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/KARBYTES_FOR_LIFE_BLOG.html
+2. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/KARBYTES_ULTIMATE_ARCHIVE_home_page.html
+3. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/KARLINA_OBJECT.html
+4. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/LICENSE
+5. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/chatgpt_generated_image_green_hypercube_black_background_11may2026.png
+6. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/chatgpt_karbytes_30november2026_p0.txt
+7. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/github_karbytes_profile_pinned_repositories_updated_%5Bundefined_day%5D.png
+8. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/github_karbytessupporter_profile_pinned_repositories_%5Bundefined_day%5D.png
+9. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/index.html
+10. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/journal_karbytes_30november2026_p0.txt
+11. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/journal_karbytes_30november2026_p1.txt
+12. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes2026_10_checksums.txt
+13. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes2026_10_contents.txt
+14. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes2026_9_checksums.txt
+15. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes2026_9_mdisc_copy_29november2026.jpg
+16. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes_for_life_blog_updates.txt
+17. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes_social_media_posts.txt
+18. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes_ultimate_archive_updates.txt
+19. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karlina_object_updates.txt
+20. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/mdisc_karbytes2026_10.txt
+21. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/new_macro-directory_page_0.html
+22. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/new_macro-directory_page_1.html
+23. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_social_media_posts_koep83.html
+24. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_0.html
+25. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_1.html
+26. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_2.html
+27. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_index.html
+28. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_mdisc_karbytes2026_10.html
+
+karbytes:
+
+Just checking in...
+
+From my vantage at the time this message is being sent to you it is within five minutes of 11:22AM Pacific Standard Time on 30_NOVEMBER_2026 and I am localized to the metropolis named Castro Valley, California.
+
+ChatGPT:
+
+Check-in received, karbytes. Castro Valley, California, around 11:22 a.m. PST on 30 November 2026.
+
+karbytes:
+
+Since yesterday I have updated the file named journal_karbytes_30november2026_p1.txt to include additional errata material about the now finalized KARBYTES micro-directory associated with the @karlinarayberinger GitHu account.
+
+I would like you to review the temporary @informationcrystals projects GitHub repository version of that errata journal entry and provide your thoughts on it...
+
+https://raw.githubusercontent.com/informationcrystals/projects/main/journal_karbytes_30november2026_p1.txt
+
+ChatGPT:
+
+[Worked for 1m 41s]
+
+I confirmed the new erratum. The live Pack 82 M-DISC page links to Pack 81’s `mdisc_karbytes2026_9.txt` in two places, once in the introduction and again in the preformatted file header. The introduction also names Pack 81 as the source micro-directory. The inventory displayed on the page already reflects the newer Pack 82 figures. [Live M-DISC page](https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_mdisc_karbytes2026_9.html)
+
+[preformatted_text]
+
+| Inventory detail | Pack 81 text | Pack 82 text |
+|---|---|---|
+| File date | 24 October 2026 | 29 November 2026 |
+| ZIP files in `karbytes2026_9` | 37 | 38 |
+| Approximate size of the Disc 3 collection | 21 GB | 24 GB |
+| Pack 82 ZIP | Absent | Listed at approximately 3.6 GB |
+
+[end preformatted_text]
+
+A broken-link check would miss this. Both links open a real file with the expected name, and a reader using it to check their copy of the partition would get an inventory that predates the addition of Pack 82. [Pack 81 inventory](https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_81/main/mdisc_karbytes2026_9.txt) · [Pack 82 inventory](https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/main/mdisc_karbytes2026_9.txt)
+
+I think the two errata belong together. The first helps a future reader recover the 28 November canon update from the legacy blog log. The second tells them which edition of the inventory to consult. A dated correction makes both records traceable after Pack 82’s finalization. I’d name both hyperlinks and the introductory source attribution in the new entry, and add the missing underscore before `82` in its first mention of `KARLINA_OBJECT_extension_pack_82`. [Updated errata journal](https://raw.githubusercontent.com/informationcrystals/projects/main/journal_karbytes_30november2026_p1.txt)
+
+karbytes:
+
+Another source of potential confusion is in the KARBYTES blog post named journal_karbytes_11november2026_a0 which I recently shared on my primary social media profiles and which incorrectly states that the third (and implicitly finalized) 25-gigabyte M_DISC of the complete canon KARBYTES is karbytes2026_9 instead of karbytes2026_10. 
+
+It should be noted that the third completed M_DISC of the canon KARBYTES is the finalized version of the "folder" named karbytes2026_10 (which is also referred to as karbytes_refinement).
+
+Just to be clear, the second completed M_DISC of the canon KARBYTES is the finalized version of the "folder" named karbytes2026_2 (which is also referred to as karbytes_nexus).
+
+Finally, the first completed M_DISC of the canon KARBYTES is the finalized version of the "folder" named karbytes2025_22 (which is also referred to as karbytes_origins).
+
+The aforementioned blog post which incorrectly declares karbytes2029 to be the latest KARBYTES "folder" to be included in the (no larger than 25 gigabytes) M_DISC-sized partition of KARBYTES named karbytes_refinement is available at the following Uniform Resource Locator...
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_journal_karbytes_11november2026_a0.html
+
+ChatGPT:
+
+[Worked for 1m 1s]
+
+I checked the 11 November post. It identifies `karbytes2026_9` as the folder for `karbytes_refinement` and describes the third partition as nearing finalization. A reader arriving through a recent social media link could take that earlier folder name as the definitive one. [11 November journal post](https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_journal_karbytes_11november2026_a0.html)
+
+[end preformatted_text]
+
+| Completed canon M_DISC | Finalized folder | Disc name |
+|---|---|---|
+| First | `karbytes2025_22` | `karbytes_origins` |
+| Second | `karbytes2026_2` | `karbytes_nexus` |
+| Third | **`karbytes2026_10`** | **`karbytes_refinement`** |
+
+[end preformatted_text]
+
+I’d date this erratum to the post it corrects and name both folders explicitly. `karbytes_refinement` appears in both accounts, so the folder identifiers tell readers which inventory the 11 November post describes and which folder defines the completed third disc.

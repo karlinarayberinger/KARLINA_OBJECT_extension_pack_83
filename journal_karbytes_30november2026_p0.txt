@@ -1,145 +1,24 @@
 /**
- * file: chatgpt_karbytes_30november2026_p0.txt
+ * file: journal_karbytes_30november2026_p0.txt
  * type: plain-text
- * date: 29_NOVEMBER_2026
+ * date: 30_NOVEMBER_2026
  * author: karbytes
  * license: PUBLIC_DOMAIN
  */
 
-The following is a plain-text transcript of a conversation between karbytes and ChatGPT 6.2 Sol (Max Effort) (Work Mode) which took place between 11:59PM Pacific Standard Time on 28_NOVEMBER_2026 and 11:59PM Pacific Standard Time on 30_NOVEMBER_2026.
+https://raw.githubusercontent.com/informationcrystals/projects/main/chatgpt_generated_image_canon_karbytes_first_three_discs_30november2026.png
 
-* * *
+https://raw.githubusercontent.com/informationcrystals/projects/main/chatgpt_karbytes_30november2026_p0.txt
 
-karbytes:
+https://raw.githubusercontent.com/informationcrystals/projects/main/chatgpt_karbytes_30november2026_p1.txt
 
-Just checking in...
+https://raw.githubusercontent.com/informationcrystals/projects/main/journal_karbytes_30november2026_p0.txt
 
-From my vantage at the time this message is being sent to you it is within five minutes of 4:10PM Pacific Standard Time on 29_NOVEMBER_2026 and I am localized to the metropolis named Castro Valley, California.
+https://raw.githubusercontent.com/informationcrystals/projects/main/journal_karbytes_30november2026_p1.txt
 
-ChatGPT:
+https://raw.githubusercontent.com/informationcrystals/projects/main/karbytes2026_9_checksums.txt
 
-Check-in received, karbytes. Castro Valley, California, around 4:10 p.m. PST on 29 November 2026.
+https://raw.githubusercontent.com/informationcrystals/projects/main/karbytes2026_9_mdisc_copy_29november2026.jpg
 
-karbytes:
+https://raw.githubusercontent.com/informationcrystals/projects/main/the_big_green_thing_30november2026_p0.jpg
 
-What I would like you to do is transcribe the following (temporarily available) video and extract all of its available EXIF data...
-
-https://raw.githubusercontent.com/informationcrystals/projects/main/karbytes_thinking_29november2026_p0.mp4
-
-ChatGPT:
-
-[Worked for 9m 42s]
-
-I transcribed the full five-minute clip and extracted its embedded metadata. The text file contains the transcript and the complete field listings. karbytes_thinking_29november2026_p0_transcript_and_metadata.txt[karbytes_thinking_29november2026_p0_transcript_and_metadata.txt](sandbox:/workspace/scratch/938c8bcf61e8/karbytes_video_29nov2026/karbytes_thinking_29november2026_p0_transcript_and_metadata.txt)
-
-## Transcript
-
-I cross-checked two speech-recognition passes and standardized project and product names. Timestamps are approximate. The bracketed word at 02:23 is uncertain.
-
-**00:02** Okay, today is the 29th of November, 2026, and I'm recording this video with the intent of only saving the transcribed spoken component and then discarding everything else because that audiovisual data is very expensive in terms of data real estate in KARBYTES.
-
-**00:30** So the challenge with the fourth M-DISC partition of KARBYTES is to be as compact as I can, or as compact as I can stand, which means that I'm likely going to be making video recordings of myself and merely keeping the transcribed spoken text in order to maximize how much information I can extract from my time.
-
-**01:07** That also helps to filter out data that might be extraneous to what I'm saying, such as environmental noise.
-
-**01:22** I like to make KARBYTES increasingly focused on what I consider to be on-brand for KARBYTES in terms of what my content goals are. Rather than explain what my content goals are, I'd rather just demonstrate what my goals are just by showing what kinds of content I intend to make more of the focus.
-
-**01:48** So what I'm going to do today is have ChatGPT help me quickly generate the micro-directory web page for Karlina Object Extension Pack 83, which is part of the fourth disc instead of the third disc, and it's part of KARBYTES_2026_10. Or maybe I'll even start with the new year and make it KARBYTES_2027_0.
-
-**02:23** I think the latter makes more sense because that's the kind of convention I already used. Last year, I started using 2026 in the partition names, even though it was still late [to] the year 2025, because I wanted to seal up the first M-DISC of KARBYTES, which is called KARBYTES_2025_22.
-
-**02:50** So what I'll do is have ChatGPT enumerate the file names and the raw GitHub URLs for those files in the order they're listed in GitHub repository after I put the files in the repository.
-
-**03:10** And then after the repository is relatively complete, I'll set it to private, but download the components and put it onto a disc or put it onto the public Information Crystals public repository.
-
-**03:28** That way it's available to the public, but it's not yet officially part of the canon KARBYTES, so that the hiatus can actually function as a clean temporal break between the third disc completion and the beginning of the fourth disc being canon KARBYTES material.
-
-**03:50** So it's still going to be temporarily publicly available, but that's because it's not officially what I consider to be yet part of the canon KARBYTES. It's just for the sake of generating the hyperlinks for the surface web page micro-directory for Karlina Object Extension Pack 83.
-
-**04:16** So I'll have some artificial intelligence transcribe this video and then throw away the video file and just keep the text.
-
-**04:27** I might have either ChatGPT transcribe this video or I'll have TurboScribe do it, but the benefit with ChatGPT doing it is that ChatGPT learned what my naming conventions are for a lot of things, so I don't have to do as much correction because it kind of auto-formats special keywords and such. So less work for me overall if I use ChatGPT.
-
-## Embedded metadata
-
-ExifTool found **no standard EXIF, GPS, XMP, or maker-note fields**. The file carries MP4/QuickTime metadata and codec information.
-
-[preformatted_text]
-
-| Field | Value |
-|---|---|
-| Embedded creation and modification timestamps | 29 November 2026, 23:55:46 UTC, equivalent to **3:55:46 p.m. PST** |
-| Samsung UTC offset tag | `-0800` |
-| Android version and capture rate | Android `17`, `30.000000` fps |
-| Duration and file size | 5:00.967, 16,690,188 bytes |
-| MP4 file header | `isom`, compatible with `isom`, `iso2`, `avc1`, and `mp41` |
-| Stored MP4 brand tags | `mp42`, minor version `0`, compatible brands `isommp42` |
-| Video | H.264 High, Level 1.2, 148 × 266 pixels, 30 fps, 9,029 frames |
-| Audio | AAC-LC stereo, 48,000 Hz |
-| Encoder tags | `Lavf60.3.100` for the container, `Lavc60.3.100 libx264` for the video |
-
-[end preformatted_text]
-
-karbytes:
-
-Just checking in...
-
-From my vantage at the time this message is being sent to you it is within five minutes of 9:53PM Pacific Standard Time on 29_NOVEMBER_2026 and I am localized to the metropolis named Castro Valley, California.
-
-ChatGPT:
-
-Check-in received, karbytes. Castro Valley, California, around 9:53 p.m. PST on 29 November 2026.
-
-karbytes:
-
-Right now the @karlinarayberinger GitHub repository named KARLINA_OBJECT_extension_pack_83 is public (just for approximately ten minutes before I set it back to private until after the Third Official Major KARYTES Hiatus (Spanning the Winter Months of the Year 2026 and Perhaps Beyond) is deemed by karbytes to be done (as soon as the next canon KARBYTES update is created and logged). Before I have you list the URLs of each file which is currently in that repository (in the order they are listed), I would like you to first review the following errata journal entry and provide your thoughts on it...
-
-https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/journal_karbytes_30november2026_p1.txt
-
-ChatGPT:
-
-[Worked for 53s]
-
-I checked both logs and confirmed the errata. The four entries stamped **11:33 p.m. PST on 28 November 2026** appear at the end of `karbytes_for_life_blog_updates.txt`. They record updates to the Pack 82 directory, both macro-directory pages, and the KARBYTES Ultimate Archive home page. The intended log, `karbytes_ultimate_archive_updates.txt`, ends at **8:49 a.m. PST on 26 October 2026**. The blog log itself says it was closed to further updates on 15 October. [Blog update log](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/blob/main/karbytes_for_life_blog_updates.txt) · [Ultimate Archive update log](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/blob/main/karbytes_ultimate_archive_updates.txt)
-
-I think Pack 83 is a good place to record this correction. A reader consulting the Ultimate Archive log alone could date the last pre-hiatus update a month too early. The errata points them to the surviving record and preserves the history of how it was filed in the finalized Pack 82.
-
-The one detail I’d add is the original timestamp. “The latest canon KARBYTES update” is clear at the time of writing, and **28 November 2026 at 11:33 p.m. PST** will still identify the exact four entries after later updates are logged. [Errata journal entry](https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/journal_karbytes_30november2026_p1.txt)
-
-karbytes:
-
-Alright, as I prepare to eventually create the KARLINA_OBJECT_extension_pack_83 micro-directory component of KARBYTES_ULTIMATE_ARCHIVE by the end of the Winter 2026 Hiatus, I would like you to list the raw Uniform Resource Locators for each file in the @karlinarayberinger GitHub repository named KARLINA_OBJECT_extension_pack_83.
-
-ChatGPT:
-
-[Worked for 1m 5s]
-
-All 28 raw file URLs from the main branch of KARLINA_OBJECT_extension_pack_83, in the order shown on GitHub:
-1. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/KARBYTES_FOR_LIFE_BLOG.html
-2. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/KARBYTES_ULTIMATE_ARCHIVE_home_page.html
-3. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/KARLINA_OBJECT.html
-4. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/LICENSE
-5. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/chatgpt_generated_image_green_hypercube_black_background_11may2026.png
-6. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/chatgpt_karbytes_30november2026_p0.txt
-7. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/github_karbytes_profile_pinned_repositories_updated_%5Bundefined_day%5D.png
-8. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/github_karbytessupporter_profile_pinned_repositories_%5Bundefined_day%5D.png
-9. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/index.html
-10. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/journal_karbytes_30november2026_p0.txt
-11. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/journal_karbytes_30november2026_p1.txt
-12. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes2026_10_checksums.txt
-13. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes2026_10_contents.txt
-14. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes2026_9_checksums.txt
-15. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes2026_9_mdisc_copy_29november2026.jpg
-16. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes_for_life_blog_updates.txt
-17. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes_social_media_posts.txt
-18. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karbytes_ultimate_archive_updates.txt
-19. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/karlina_object_updates.txt
-20. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/mdisc_karbytes2026_10.txt
-21. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/new_macro-directory_page_0.html
-22. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/new_macro-directory_page_1.html
-23. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_social_media_posts_koep83.html
-24. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_0.html
-25. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_1.html
-26. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_extension_2.html
-27. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_karbytes_wayback_machine_saves_precision_batches_index.html
-28. https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/unlisted_web_page_mdisc_karbytes2026_10.html

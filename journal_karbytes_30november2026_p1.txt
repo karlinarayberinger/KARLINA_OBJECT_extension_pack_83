@@ -1,13 +1,39 @@
 /**
  * file: journal_karbytes_30november2026_p1.txt
  * type: plain-text
- * date: 29_NOVEMBER_2026
+ * date: 30_NOVEMBER_2026
  * author: karbytes
  * license: PUBLIC_DOMAIN
  */
+
+// 29_NOVEMBER_2026
 
 Errata pertaining to the approximately 25 gigabyte partition of karbytes named karbytes2026_9...
 
 The latest canon KARBYTES update was logged in the wrong file. Namely, it was listed in the file named karbytes_for_life_blog_updates.txt instead of the file named karbytes_ultimate_archive_updates.txt.
 
 Those particular files are part of the KARLINA_OBJECT_extension_pack_82 micro-directory (which is the newest KARLINA_OBJECT_extension_pack micro-directory in karbytes2026_9).
+
+* * *
+
+// 30_NOVEMBER_2026
+
+Errata pertaining to the approximately 25 gigabyte partition of karbytes named karbytes2026_9...
+
+The live web hosted GitHub dot Io web page whose HTML source code file is named unlisted_web_page_mdisc_karbytes2026_9.html inside of the @karlinarayberinger KARLINA_OBJECT_extension_pack82 points to the wrong plain-text file named mdisc_karbytes2026_9.txt. What that live GitHub dot Io web page is supposed to point to is the @karlinarayberinger KARLINA_OBJECT_extension_pack_82 version of that plain-text file instead of to the version of that file which is hosted inside of the @karlinarayberinger KARLINA_OBJECT_extension_pack_81 GitHub repository. 
+
+* * *
+
+// 30_NOVEMBER_2026
+
+Another source of potential confusion is in the KARBYTES blog post named journal_karbytes_11november2026_a0 which I recently shared on my primary social media profiles and which incorrectly states that the third (and implicitly finalized) 25-gigabyte M_DISC of the complete canon KARBYTES is karbytes2026_9 instead of karbytes2026_10. 
+
+It should be noted that the third completed M_DISC of the canon KARBYTES is the finalized version of the "folder" named karbytes2026_10 (which is also referred to as karbytes_refinement).
+
+Just to be clear, the second completed M_DISC of the canon KARBYTES is the finalized version of the "folder" named karbytes2026_2 (which is also referred to as karbytes_nexus).
+
+Finally, the first completed M_DISC of the canon KARBYTES is the finalized version of the "folder" named karbytes2025_22 (which is also referred to as karbytes_origins).
+
+The aforementioned blog post which incorrectly declares karbytes2029 to be the latest KARBYTES "folder" to be included in the (no larger than 25 gigabytes) M_DISC-sized partition of KARBYTES named karbytes_refinement is available at the following Uniform Resource Locator...
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_journal_karbytes_11november2026_a0.html
