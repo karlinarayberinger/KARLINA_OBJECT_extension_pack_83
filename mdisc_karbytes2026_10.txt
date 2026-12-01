@@ -482,7 +482,7 @@ M_DISC 3 of 3 data collection size: approximately 24 gigabytes
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-karbytes2026_10: // folder contains exactly 40 files (approximately 22445.30 megabytes total).
+karbytes2026_10: // folder contains exactly 40 files (approximately 22445.47 megabytes total).
 
     - zip_file_0: karbytes_23AndMe_Ancestry_Data-main.zip // 6.8 megabytes
 
@@ -542,7 +542,7 @@ karbytes2026_10: // folder contains exactly 40 files (approximately 22445.30 meg
 
     - zip_file_28: KARLINA_OBJECT_extension_pack_82-main.zip // 3.6 gigabytes
 
-    - zip_file_29: KARLINA_OBJECT_extension_pack_83-main.zip // 12.1 megabytes
+    - zip_file_29: KARLINA_OBJECT_extension_pack_83-main.zip // 12.3 megabytes
 
     - zip_file_30: karbytes_wayback_machine_saves_precision_batches-main.zip // 832.3 kilobytes; downloaded from a private karbytes-created GitHub repository; may contain some public karbytes content in the form of "unlisted web page" source code and associated media files (for the website named Karbytes For Life Blog dot WordPress dot Com). 
 
