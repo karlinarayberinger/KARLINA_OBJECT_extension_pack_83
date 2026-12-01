@@ -26,6 +26,8 @@ The live web hosted GitHub dot Io web page whose HTML source code file is named 
 
 // 30_NOVEMBER_2026
 
+Errata pertaining to the approximately 25 gigabyte partition of karbytes named karbytes2026_9...
+
 Another source of potential confusion is in the KARBYTES blog post named journal_karbytes_11november2026_a0 which I recently shared on my primary social media profiles and which incorrectly states that the third (and implicitly finalized) 25-gigabyte M_DISC of the complete canon KARBYTES is karbytes2026_9 instead of karbytes2026_10. 
 
 It should be noted that the third completed M_DISC of the canon KARBYTES is the finalized version of the "folder" named karbytes2026_10 (which is also referred to as karbytes_refinement).
@@ -37,3 +39,13 @@ Finally, the first completed M_DISC of the canon KARBYTES is the finalized versi
 The aforementioned blog post which incorrectly declares karbytes2029 to be the latest KARBYTES "folder" to be included in the (no larger than 25 gigabytes) M_DISC-sized partition of KARBYTES named karbytes_refinement is available at the following Uniform Resource Locator...
 
 https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_journal_karbytes_11november2026_a0.html
+
+* * *
+
+// 30_NOVEMBER_2026
+
+Errata pertaining to the approximately 25 gigabyte partition of karbytes named karbytes2026_9...
+
+karbytes noticed that the web page title (in the head section of the following HTML source code file) is incorrect (and should be chatgpt_karbytes_28november2026_a1 instead of chatgpt_karbytes_28november2026_a0)...
+
+https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/main/unlisted_web_page_chatgpt_karbytes_28november2026_a1.html
