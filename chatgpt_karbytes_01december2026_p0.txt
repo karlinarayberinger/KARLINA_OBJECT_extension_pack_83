@@ -42,6 +42,8 @@ KARBYTES.chatgpt_karbytes_01december2026_p0.relevant_KARBYTES_files[8]: https://
 
 KARBYTES.chatgpt_karbytes_01december2026_p0.relevant_KARBYTES_files[9]: https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_chatgpt_karbytes_16november2026_a0.html
 
+KARBYTES.chatgpt_karbytes_01december2026_p0.relevant_KARBYTES_files[10]: https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/chatgpt_karbytes_01december2026_p0.txt
+
 [preformatted_text]
 
 * * *
@@ -1242,3 +1244,13 @@ The extra link is the Pack 83 micro-directory itself, listed first on sub-index 
 **One known discrepancy carries over.** Sub-index 1 includes both the raw and rendered URLs for `unlisted_web_page_chatgpt_karbytes_01december2026_a0.html`. I opened both and confirmed that each returns **HTTP 404**. The batches reproduce the complete link list, including those two broken destinations.
 
 [Pack 83 micro-directory](https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/) · [Sub-index 0](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_0.html) · [Sub-index 1](https://karbytessupporter.github.io/karbytes_wayback_machine_saves_precision_batches_extension_2/sub-index_page_1.html)
+
+karbytes:
+
+Generate a maximally detailed (plain-text only, zero-url) essay summarizing the following document:
+
+https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/main/chatgpt_karbytes_01december2026_p0.txt
+
+Carefully examine and describe the resource in maximal detail followed by your own maximally detailed and maximally open-ended first person subjective commentary. Also provide EXIF data (if available).
+
+(This time favor constraining the response to in-conversation text only but choose instead to format the response as a downloadable markdown file if you think that would make for a more detail-rich report).
