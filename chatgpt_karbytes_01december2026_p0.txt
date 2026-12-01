@@ -1195,3 +1195,19 @@ Also verify whether or not every hyperlink on that micro-directory web page whos
 Finally, identify any discrepancies you notice while fulfilling this request.
 
 (This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
+
+ChatGPT:
+
+[Worked for 2m 51s]
+
+All **36 files tracked in Pack 83** have exactly one full-URL raw GitHub link, in repository order. The micro-directory lists **37 raw links** because it includes one entry for a file absent from the repository. All 37 display the exact URL they target.
+
+The sole discrepancy affects two links for `unlisted_web_page_chatgpt_karbytes_01december2026_a0.html`:
+
+- **Raw link.** GitHub’s repository API returned **404** for the file.
+
+- **`(*)` link.** It points to the corresponding GitHub Pages path, which has no source file in the audited commit.
+
+The other **7 of 8 `(*)` links** point to the correct GitHub Pages paths for their adjacent HTML files.
+
+GitHub records a successful Pages deployment of commit `c81a637`. Direct HTTP checks of the published Pages URLs were unavailable, so the `(*)` findings are based on the deployed source. [Audited index](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/blob/c81a637a3db28ef1d27819bf424e6f9ec61774b2/index.html) · [Pages deployment](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_83/actions/runs/46621790699)
