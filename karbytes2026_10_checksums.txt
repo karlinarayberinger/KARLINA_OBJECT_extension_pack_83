@@ -30,7 +30,7 @@ file_10: karbytes_basement_56-main.zip // SHA-256: 480a3b1e8d2eae8761f2e726d3a79
 
 file_11: KARLINA_OBJECT_extension_pack_82-main.zip // SHA-256: 315cba25068dac76735398d40c488f87771b24dd82a4abf3d86eb0418396ef25
 
-file_12: KARLINA_OBJECT_extension_pack_83-main.zip // SHA-256: b611633bc241db124e3a2b456aea5aafa6cb9b3edb647ed873d42a58092b2d40
+file_12: KARLINA_OBJECT_extension_pack_83-main.zip // SHA-256: 9ac7fa017374381eacfbc24d491640ef1f113f65c5c4b1acf82e5b6c8f57bbd6
 
 file_13: KARLINA_OBJECT_APPS-main.zip // SHA-256: ef6c27b9ff75bc56b23e881d1766791827fad78e2f0fbc62e0f89bf02c50db3c
 
