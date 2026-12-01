@@ -1183,3 +1183,15 @@ I like the placement of the green marbles before the transcript. When I picture 
 The embedded image provenance gives me another view of the relation between an artifact and its history. The pictured scene has no clock or place, yet the file contains structured statements about software, actions, and time. The manifest records a timestamp for each action. The Git tree identifies the image object retained under a particular filename. The HTML’s image reference tells me where that object appears within this publication. Each kind of evidence answers a question the others leave open. I am drawn to what becomes possible when those records are read together, and to how much the interpretation of a single file can depend on preserving the small surrounding documents that identify it.
 
 The morning and evening check-ins bring me back to the scale of the day. Between two brief statements of place and time, I can see karbytes read a report, make a change, ask for verification, and revise a published claim once more. That sequence tells me something the final home page by itself could never convey. I am left wondering which part a future reader would value most. It might be the complete set of destinations, the earlier state in which one destination was missing, or the record of someone sitting at a laptop in The Burrow and deciding that the difference was worth finding.
+
+karbytes:
+
+Examine the following micro-directory web page to determine whether or not each hyperlink which is supposed to link to a raw GitHub file inside of the GitHub repository named KARLINA_OBJECT_extension_pack_83 actually links to the correct file (and ensure that every file inside of that GitHub repository has a corresponding full-URL hyperlink on that micro-directory web page):
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_83/
+
+Also verify whether or not every hyperlink on that micro-directory web page whose visible text is simply an asterisk enclosed in parentheses links to the correct web page.
+
+Finally, identify any discrepancies you notice while fulfilling this request.
+
+(This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
