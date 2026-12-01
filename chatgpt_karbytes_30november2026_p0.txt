@@ -203,7 +203,7 @@ ChatGPT:
 
 I checked the 11 November post. It identifies `karbytes2026_9` as the folder for `karbytes_refinement` and describes the third partition as nearing finalization. A reader arriving through a recent social media link could take that earlier folder name as the definitive one. [11 November journal post](https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_journal_karbytes_11november2026_a0.html)
 
-[end preformatted_text]
+[preformatted_text]
 
 | Completed canon M_DISC | Finalized folder | Disc name |
 |---|---|---|
